@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://elmetodomirada2020.github.io/mirada2020-web-oficial/sitemap.xml
+Sitemap: https://eme2020.conscienciaysaludnatural.com/sitemap.xml
